@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shop Haven & Loom homeware collections by material and category." />
+    <title>Shop homeware · Haven & Loom</title>
+    <link rel="icon" href="../shared/caiyu-favicon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="/assets/brand/caiyu-brand.css?v=20261205">
+</head>
+  <body data-page="shop">
+    <div id="site-header"></div>
+    <main>
+      <section class="catalog-intro">
+        <div>
+          <p class="eyebrow">Trade catalogue · 2027</p>
+          <h1>Objects for the<br /><em>everyday table.</em></h1>
+        </div>
+        <p>
+          Browse by material, finish and use. Every piece is available for sampling and can be
+          developed further with your own color or label.
+        </p>
+      </section>
+      <section class="catalog">
+        <div class="catalog-categories" data-shop-categories></div>
+        <div class="catalog-toolbar">
+          <label class="search-field">
+            <i data-lucide="search"></i>
+            <input type="search" placeholder="Search products or materials" data-shop-search />
+          </label>
+          <div class="catalog-toolbar__right">
+            <span data-result-count>8 pieces</span>
+            <label class="select-field">
+              <span>Sort</span>
+              <select data-sort>
+                <option value="featured">Featured</option>
+                <option value="newest">Newest</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="product-grid product-grid--catalog" data-shop-grid></div>
+      </section>
+      <section class="catalog-support">
+        <div><i data-lucide="swatch-book"></i><h2>Need a custom color?</h2><p>Our material team can develop glaze, weave and packaging around your range.</p></div>
+        <div><i data-lucide="package-check"></i><h2>Sampling made simple</h2><p>Order single pieces, compare finishes and credit sample fees against your first volume order.</p></div>
+        <div><i data-lucide="file-text"></i><h2>Buyer documents</h2><p>Specification sheets, care cards, material certificates and carton dimensions are available.</p></div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <div id="global-dialogs"></div>
+    <script src="../shared/icons/lucide.min.js"></script>
+    <script type="module" src="./app.js"></script>
+    <script src="/assets/brand/caiyu-brand.js?v=20261205" defer></script>
+</body>
+</html>

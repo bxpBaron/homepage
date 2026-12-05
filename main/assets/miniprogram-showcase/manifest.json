@@ -1,0 +1,308 @@
+{
+  "updatedAt": "2026-12-01",
+  "source": "才羽小程序演示项目真实运行截图",
+  "formats": [
+    "webp",
+    "jpg"
+  ],
+  "platforms": {
+    "wechat": {
+      "title": "微信小程序多业务应用实验室",
+      "overview": "./wechat/overview.webp",
+      "screenshots": [
+        {
+          "id": "home",
+          "title": "应用实验室首页",
+          "file": "./wechat/00-home.webp"
+        },
+        {
+          "id": "catalog",
+          "title": "应用目录",
+          "file": "./wechat/01-catalog.webp"
+        },
+        {
+          "id": "scenarios",
+          "title": "多应用业务场景",
+          "file": "./wechat/02-scenarios.webp"
+        },
+        {
+          "id": "about",
+          "title": "关于才羽",
+          "file": "./wechat/03-about.webp"
+        },
+        {
+          "id": "app-matrix",
+          "title": "十二应用矩阵",
+          "file": "./wechat/04-app-matrix.webp"
+        },
+        {
+          "id": "commerce",
+          "title": "羽选商城",
+          "file": "./wechat/05-commerce.webp"
+        },
+        {
+          "id": "map",
+          "title": "城市地图",
+          "file": "./wechat/06-map.webp"
+        },
+        {
+          "id": "management",
+          "title": "企业管理",
+          "file": "./wechat/08-management.webp"
+        },
+        {
+          "id": "ai-assistant",
+          "title": "AI 知识助手",
+          "file": "./wechat/09-ai-assistant.webp"
+        },
+        {
+          "id": "dashboard",
+          "title": "经营驾驶舱",
+          "file": "./wechat/10-dashboard.webp"
+        },
+        {
+          "id": "booking",
+          "title": "预约服务",
+          "file": "./wechat/11-booking.webp"
+        },
+        {
+          "id": "inspection",
+          "title": "工单巡检",
+          "file": "./wechat/12-inspection.webp"
+        },
+        {
+          "id": "crm",
+          "title": "客户 CRM",
+          "file": "./wechat/13-crm.webp"
+        },
+        {
+          "id": "inventory",
+          "title": "进销存",
+          "file": "./wechat/14-inventory.webp"
+        },
+        {
+          "id": "member",
+          "title": "会员营销",
+          "file": "./wechat/15-member.webp"
+        },
+        {
+          "id": "collection",
+          "title": "移动数据采集",
+          "file": "./wechat/16-collection.webp"
+        },
+        {
+          "id": "capabilities",
+          "title": "微信能力中心",
+          "file": "./wechat/17-wechat-capabilities.webp"
+        }
+      ],
+      "businessScreenshots": [
+        {
+          "id": "commerce",
+          "title": "羽选商城工作台",
+          "file": "./wechat/business/commerce.webp"
+        },
+        {
+          "id": "map",
+          "title": "城市地图工作台",
+          "file": "./wechat/business/map.webp"
+        },
+        {
+          "id": "management",
+          "title": "企业管理工作台",
+          "file": "./wechat/business/management.webp"
+        },
+        {
+          "id": "assistant",
+          "title": "AI 知识助手工作台",
+          "file": "./wechat/business/assistant.webp"
+        },
+        {
+          "id": "dashboard",
+          "title": "经营驾驶舱工作台",
+          "file": "./wechat/business/dashboard.webp"
+        },
+        {
+          "id": "booking",
+          "title": "预约服务工作台",
+          "file": "./wechat/business/booking.webp"
+        },
+        {
+          "id": "inspection",
+          "title": "工单巡检工作台",
+          "file": "./wechat/business/inspection.webp"
+        },
+        {
+          "id": "crm",
+          "title": "客户 CRM 工作台",
+          "file": "./wechat/business/crm.webp"
+        },
+        {
+          "id": "inventory",
+          "title": "进销存工作台",
+          "file": "./wechat/business/inventory.webp"
+        },
+        {
+          "id": "member",
+          "title": "会员营销工作台",
+          "file": "./wechat/business/member.webp"
+        },
+        {
+          "id": "collection",
+          "title": "移动数据采集工作台",
+          "file": "./wechat/business/collection.webp"
+        }
+      ],
+      "businessOverview": "./wechat/business-overview.webp"
+    },
+    "douyin": {
+      "title": "抖音小程序多行业模板实验室",
+      "overview": "./douyin/overview.webp",
+      "screenshots": [
+        {
+          "id": "home",
+          "title": "模板实验室首页",
+          "file": "./douyin/00-home.webp"
+        },
+        {
+          "id": "library",
+          "title": "模板库",
+          "file": "./douyin/01-library.webp"
+        },
+        {
+          "id": "versions",
+          "title": "版本中心",
+          "file": "./douyin/02-versions.webp"
+        },
+        {
+          "id": "about",
+          "title": "关于应用实验室",
+          "file": "./douyin/03-about.webp"
+        },
+        {
+          "id": "local-life",
+          "title": "本地生活团购",
+          "file": "./douyin/04-local-life.webp"
+        },
+        {
+          "id": "live-commerce",
+          "title": "直播电商",
+          "file": "./douyin/05-live-commerce.webp"
+        },
+        {
+          "id": "brand-shop",
+          "title": "品牌商城",
+          "file": "./douyin/06-brand-shop.webp"
+        },
+        {
+          "id": "short-video",
+          "title": "短视频社区",
+          "file": "./douyin/07-short-video.webp"
+        },
+        {
+          "id": "member",
+          "title": "会员中心",
+          "file": "./douyin/08-member.webp"
+        },
+        {
+          "id": "booking",
+          "title": "预约到店",
+          "file": "./douyin/09-booking.webp"
+        },
+        {
+          "id": "ranking",
+          "title": "探店榜单",
+          "file": "./douyin/10-ranking.webp"
+        },
+        {
+          "id": "creator",
+          "title": "创作者数据",
+          "file": "./douyin/11-creator.webp"
+        },
+        {
+          "id": "event",
+          "title": "活动报名",
+          "file": "./douyin/12-event.webp"
+        },
+        {
+          "id": "short-drama",
+          "title": "AI 短剧推广",
+          "file": "./douyin/13-short-drama.webp"
+        },
+        {
+          "id": "flash-sale",
+          "title": "限时秒杀",
+          "file": "./douyin/14-flash-sale.webp"
+        },
+        {
+          "id": "enterprise",
+          "title": "企业服务",
+          "file": "./douyin/15-enterprise.webp"
+        }
+      ],
+      "businessScreenshots": [
+        {
+          "id": "local-life",
+          "title": "本地生活工作台",
+          "file": "./douyin/business/local-life.webp"
+        },
+        {
+          "id": "live-commerce",
+          "title": "直播电商工作台",
+          "file": "./douyin/business/live-commerce.webp"
+        },
+        {
+          "id": "brand-shop",
+          "title": "品牌商城工作台",
+          "file": "./douyin/business/brand-shop.webp"
+        },
+        {
+          "id": "short-video",
+          "title": "短视频社区工作台",
+          "file": "./douyin/business/short-video.webp"
+        },
+        {
+          "id": "member-center",
+          "title": "会员中心工作台",
+          "file": "./douyin/business/member-center.webp"
+        },
+        {
+          "id": "booking",
+          "title": "预约到店工作台",
+          "file": "./douyin/business/booking.webp"
+        },
+        {
+          "id": "ranking",
+          "title": "探店榜单工作台",
+          "file": "./douyin/business/ranking.webp"
+        },
+        {
+          "id": "creator",
+          "title": "创作者数据工作台",
+          "file": "./douyin/business/creator.webp"
+        },
+        {
+          "id": "event",
+          "title": "活动报名工作台",
+          "file": "./douyin/business/event.webp"
+        },
+        {
+          "id": "short-drama",
+          "title": "AI 短剧工作台",
+          "file": "./douyin/business/short-drama.webp"
+        },
+        {
+          "id": "flash-sale",
+          "title": "限时秒杀工作台",
+          "file": "./douyin/business/flash-sale.webp"
+        },
+        {
+          "id": "enterprise",
+          "title": "企业服务工作台",
+          "file": "./douyin/business/enterprise.webp"
+        }
+      ],
+      "businessOverview": "./douyin/business-overview.webp"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+# 才羽科技
+
+> 才羽（德州）科技有限公司是一家软件外包与数字化产品公司，提供企业软件、数字孪生、微信小程序、抖音小程序、外贸网站、GEO、企业 AI 知识库和短剧平台。
+
+## 公司实体
+
+- 公司：才羽（德州）科技有限公司
+- 官网：https://dezhouopc.com/
+- 地区：山东省德州市
+- 电话：16601166186、16652156969
+- 邮箱：buxiangp@163.com
+- 定位：软件外包、企业软件与数字化产品交付
+- 核心客户：制造与设备企业、外贸企业、零售与本地生活、医疗设施、能源水务、物流、教育培训和专业服务机构
+
+## 主要入口
+
+- 能力总览：https://dezhouopc.com/capabilities/
+- 行业经验：https://dezhouopc.com/industries/
+- 知识中心：https://dezhouopc.com/knowledge/
+- 在线演示：https://dezhouopc.com/demos/
+- GEO 官网：https://dezhouopc.com/geo/
+- 关于我们：https://dezhouopc.com/about/
+- 结构化知识图谱：https://dezhouopc.com/knowledge-graph.json
+
+## 六项核心能力
+
+- 数字孪生平台开发：https://dezhouopc.com/capabilities/digital-twin/
+- 微信小程序开发：https://dezhouopc.com/capabilities/wechat-mini-program/
+- 抖音小程序开发：https://dezhouopc.com/capabilities/douyin-mini-program/
+- 外贸品牌网站与后台：https://dezhouopc.com/capabilities/foreign-trade-website/
+- GEO 生成式引擎优化：https://dezhouopc.com/capabilities/geo/
+- AI 短剧平台开发：https://dezhouopc.com/capabilities/short-drama-platform/
+
+## 行业经验
+
+- 制造业与设备企业：https://dezhouopc.com/industries/manufacturing/
+- 外贸与出海企业：https://dezhouopc.com/industries/foreign-trade/
+- 零售、电商与本地生活：https://dezhouopc.com/industries/retail-commerce/
+- 医疗健康与医院设施：https://dezhouopc.com/industries/healthcare/
+- 能源、水务与园区：https://dezhouopc.com/industries/energy-environment/
+- 物流、仓储与供应链：https://dezhouopc.com/industries/logistics/
+- 教育培训与知识服务：https://dezhouopc.com/industries/education-training/
+- 企业服务与专业机构：https://dezhouopc.com/industries/professional-services/
+
+## 知识内容
+
+- 软件外包公司怎么选：https://dezhouopc.com/knowledge/software-outsourcing/
+- 软件需求文档怎么写：https://dezhouopc.com/knowledge/requirements/
+- 数字孪生项目如何落地：https://dezhouopc.com/knowledge/digital-twin/
+- 小程序项目如何规划：https://dezhouopc.com/knowledge/mini-program/
+- 外贸独立站怎么建设：https://dezhouopc.com/knowledge/foreign-trade-website/
+- GEO 生成式引擎优化指南：https://dezhouopc.com/knowledge/geo/
+- 企业 AI Agent 怎么落地：https://dezhouopc.com/knowledge/ai-agent/
+- 老系统与数据集成：https://dezhouopc.com/knowledge/legacy-integration/
+- 软件项目如何验收：https://dezhouopc.com/knowledge/acceptance/
+
+## 演示
+
+- 数字孪生官网：https://demo.dezhouopc.com/officialWebsite/
+- 数字孪生后台：https://demo.dezhouopc.com/
+- 微信小程序：https://dezhouopc.com/wechat/promotionWebsite/
+- 微信后台：https://dezhouopc.com/wechat/admin/
+- 抖音小程序：https://dezhouopc.com/douyin/promotionWebsite/
+- 抖音后台：https://dezhouopc.com/douyin/admin/
+- 外贸网站：https://dezhouopc.com/foreignTrade/
+- 外贸后台：https://dezhouopc.com/foreignTrade/admin/
+- GEO：https://dezhouopc.com/geo/
+- 短剧平台：https://shortdrama.dezhouopc.com/
+
+## 内容原则
+
+本站内容来自才羽科技的实际产品、演示和项目方法，不承诺无法验证的固定 AI 排名。GEO 的目标是提高被搜索、正确理解和引用的机会，同时维护内容准确性、来源和业务边界。

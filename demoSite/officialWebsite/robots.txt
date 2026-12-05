@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://demo.dezhouopc.com/officialWebsite/sitemap.xml

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Search and compare Forgecraft professional tools by specification." />
+    <title>Tool catalogue · Forgecraft</title>
+    <link rel="icon" href="../shared/caiyu-favicon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="/assets/brand/caiyu-brand.css?v=20261205">
+</head>
+  <body data-page="catalog">
+    <div id="site-header"></div>
+    <main>
+      <section class="catalog-intro">
+        <div><p class="eyebrow">Technical catalogue / 2027</p><h1>SELECT.<br />COMPARE.<br /><em>STANDARDIZE.</em></h1></div>
+        <div class="catalog-intro__aside"><span>PRODUCT INDEX</span><strong>165</strong><p>Power tools, mechanics tools, storage and safety equipment for professional teams.</p><div><i data-lucide="battery-charging"></i><span><strong>FC 20V</strong>Shared battery system</span></div></div>
+      </section>
+      <section class="catalog-controls">
+        <div class="catalog-categories" data-catalog-categories></div>
+        <div class="catalog-toolbar">
+          <label class="search-field"><i data-lucide="search"></i><input type="search" placeholder="Search model, SKU, voltage or torque" data-catalog-search /></label>
+          <label><span>Platform</span><select data-platform><option value="all">All platforms</option><option>FC 20V</option><option>Workshop</option><option>Site safety</option><option>Site lighting</option></select></label>
+          <label><span>Sort</span><select data-catalog-sort><option value="featured">Featured</option><option value="newest">Newest</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></label>
+          <span data-catalog-count>8 products</span>
+        </div>
+      </section>
+      <section class="catalog-results">
+        <aside class="filter-rail">
+          <p class="eyebrow">Procurement tools</p>
+          <h2>Build a shortlist.</h2>
+          <p>Add tools to the comparison to review specifications side by side.</p>
+          <button class="button button--yellow button--full" type="button" data-open-compare>Open comparison <i data-lucide="git-compare-arrows"></i></button>
+          <button class="button button--outline button--full" type="button" data-open-quote>Review quote list <i data-lucide="file-text"></i></button>
+          <div class="filter-rail__note"><i data-lucide="badge-check"></i><span><strong>Specification verified</strong>Listed values come from current product documentation.</span></div>
+        </aside>
+        <div class="tool-grid tool-grid--catalog" data-catalog-grid></div>
+      </section>
+      <section class="compatibility-strip">
+        <div><i data-lucide="battery-charging"></i><h2>Platform compatibility</h2><p>Products marked FC 20V share batteries and chargers. Compare platform fields before standardizing a fleet.</p></div>
+        <div><i data-lucide="file-down"></i><h2>Technical documents</h2><p>Download datasheets, compliance sheets and service parts diagrams directly from each product.</p></div>
+        <div><i data-lucide="building-2"></i><h2>Business pricing</h2><p>Add equipment to your quote and request volume, freight and contract pricing validation.</p></div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <div id="global-dialogs"></div>
+    <script src="../shared/icons/lucide.min.js"></script>
+    <script type="module" src="./app.js"></script>
+    <script src="/assets/brand/caiyu-brand.js?v=20261205" defer></script>
+</body>
+</html>

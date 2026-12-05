@@ -1,0 +1,19 @@
+{
+  "name": "才羽科技",
+  "short_name": "才羽科技",
+  "description": "软件外包、企业软件、数字孪生、微信与抖音小程序、外贸网站、GEO、企业 AI 与短剧平台",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#f7f5ef",
+  "categories": ["business", "productivity", "developer"],
+  "icons": [
+    {
+      "src": "/assets/images/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ]
+}

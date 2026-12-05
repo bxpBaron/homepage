@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>老系统数据集成｜接口、数据库、文件与流程改造</title>
+    <meta name="description" content="企业老系统和新软件的数据集成指南，覆盖接口、数据库、文件交换、主数据、同步、权限、异常和渐进式替换。">
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+    <meta name="theme-color" content="#f2f4ef">
+    <link rel="canonical" href="https://dezhouopc.com/knowledge/legacy-integration/">
+    <link rel="icon" href="/assets/brand/caiyu-favicon.png">
+    <link rel="stylesheet" href="/assets/css/content-pages.css?v=20261205">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:title" content="老系统数据集成｜接口、数据库、文件与流程改造">
+    <meta property="og:description" content="企业老系统和新软件的数据集成指南，覆盖接口、数据库、文件交换、主数据、同步、权限、异常和渐进式替换。">
+    <meta property="og:url" content="https://dezhouopc.com/knowledge/legacy-integration/">
+    <meta property="og:image" content="https://dezhouopc.com/assets/images/og-cover.jpg">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://dezhouopc.com/#organization",
+      "name": "才羽（德州）科技有限公司",
+      "alternateName": "才羽科技",
+      "url": "https://dezhouopc.com/",
+      "logo": "https://dezhouopc.com/assets/brand/caiyu-logo.png",
+      "email": "buxiangp@163.com",
+      "telephone": [
+        "16601166186",
+        "16652156969"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "山东省",
+        "addressLocality": "德州市"
+      },
+      "areaServed": [
+        "中国",
+        "全球"
+      ],
+      "knowsAbout": [
+        "软件外包",
+        "企业软件定制",
+        "数字孪生",
+        "微信小程序",
+        "抖音小程序",
+        "外贸网站",
+        "GEO 生成式引擎优化",
+        "企业 AI 知识库",
+        "AI 短剧平台"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://dezhouopc.com/knowledge/legacy-integration/#article",
+      "headline": "老系统数据集成｜接口、数据库、文件与流程改造",
+      "description": "企业老系统和新软件的数据集成指南，覆盖接口、数据库、文件交换、主数据、同步、权限、异常和渐进式替换。",
+      "author": {
+        "@id": "https://dezhouopc.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://dezhouopc.com/#organization"
+      },
+      "dateModified": "2026-12-05",
+      "datePublished": "2026-12-05",
+      "mainEntityOfPage": "https://dezhouopc.com/knowledge/legacy-integration/#webpage",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dezhouopc.com/knowledge/legacy-integration/#webpage",
+      "url": "https://dezhouopc.com/knowledge/legacy-integration/",
+      "name": "老系统数据集成｜接口、数据库、文件与流程改造",
+      "description": "企业老系统和新软件的数据集成指南，覆盖接口、数据库、文件交换、主数据、同步、权限、异常和渐进式替换。",
+      "isPartOf": {
+        "@id": "https://dezhouopc.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://dezhouopc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "知识中心",
+          "item": "https://dezhouopc.com/knowledge/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "老系统与数据集成",
+          "item": "https://dezhouopc.com/knowledge/legacy-integration/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "老系统没有 API 怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可评估数据库、文件、消息、设备网关或人工导出，但要先确认安全和维护成本。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "应该替换还是集成？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "根据业务价值、维护成本、风险和替换周期判断，可以采用渐进式改造。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何保证数据一致？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "需要明确唯一主数据源、同步方向、时间窗口、差异核对和异常处理。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+    <link rel="stylesheet" href="/assets/brand/caiyu-brand.css?v=20261205">
+</head>
+  <body class="article-page">
+
+    <header class="content-header">
+      <a class="content-brand" href="/">
+        <img src="/assets/brand/caiyu-logo.png" data-caiyu-logo alt="" width="34" height="34">
+        <span><strong>才羽科技</strong><small>CAIYU TECHNOLOGY</small></span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="/capabilities/">能力</a>
+        <a href="/industries/">行业经验</a>
+        <a href="/knowledge/" aria-current="page">知识中心</a>
+        <a href="/demos/">演示</a>
+        <a href="/#contact">咨询</a>
+      </nav>
+    </header>
+
+  <main>
+    <section class="article-hero">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/knowledge/">知识中心</a><span>/</span><span>老系统与数据集成</span></nav>
+      <p class="eyebrow">CAIYU KNOWLEDGE / 决策指南</p>
+      <h1>老系统数据集成｜接口、数据库、文件与流程改造</h1>
+      <p class="content-lead">企业老系统和新软件的数据集成指南，覆盖接口、数据库、文件交换、主数据、同步、权限、异常和渐进式替换。</p>
+      <div class="article-meta"><span>才羽科技</span><span>更新于 2026-12-05</span><span>适合企业负责人、产品与信息化团队</span></div>
+    </section>
+    <div class="content-layout">
+      <aside class="content-toc"><strong>文章目录</strong><a href="#section-1">01 先盘点系统与主数据</a><a href="#section-2">02 选择最小可行集成方式</a><a href="#section-3">03 避免页面直接依赖老库</a><a href="#section-4">04 保留回退与核对机制</a><a href="#checklist">检查清单</a><a href="#faq">常见问题</a></aside>
+      <article class="content-body article-body">
+        <section class="answer-box"><span>直接回答</span><h2>老系统与数据集成</h2><p>老系统集成不应默认推倒重来。先梳理数据、流程和系统边界，优先通过受控接口或中间层连接，再按业务价值逐步替换高风险部分。</p></section>
+        <section id="section-1"><p class="section-index">01</p><h2>先盘点系统与主数据</h2><p>确认客户、项目、设备、订单、人员等对象的来源系统和责任人，处理重复编码和口径冲突。</p></section><section id="section-2"><p class="section-index">02</p><h2>选择最小可行集成方式</h2><p>根据条件选择 API、数据库视图、文件交换、消息队列或人工导入，并明确频率、方向和失败处理。</p></section><section id="section-3"><p class="section-index">03</p><h2>避免页面直接依赖老库</h2><p>直接耦合数据库结构会让安全和升级风险扩大。优先建立稳定接口或集成服务。</p></section><section id="section-4"><p class="section-index">04</p><h2>保留回退与核对机制</h2><p>同步应有日志、重试、告警、差异核对和人工补偿，不能假设网络与第三方系统始终正常。</p></section>
+        <section id="checklist"><p class="section-index">CHECKLIST</p><h2>项目检查清单</h2><div class="check-list"><p>系统边界和责任人清楚</p><p>主数据编码统一</p><p>接口有日志、重试和告警</p><p>敏感权限最小化</p><p>有回退和人工补偿方案</p></div></section>
+
+        <section id="faq"><p class="section-index">FAQ</p><h2>常见问题</h2><div class="faq-list"><details><summary>老系统没有 API 怎么办？</summary><p>可评估数据库、文件、消息、设备网关或人工导出，但要先确认安全和维护成本。</p></details><details><summary>应该替换还是集成？</summary><p>根据业务价值、维护成本、风险和替换周期判断，可以采用渐进式改造。</p></details><details><summary>如何保证数据一致？</summary><p>需要明确唯一主数据源、同步方向、时间窗口、差异核对和异常处理。</p></details></div></section>
+
+        <section class="related-section"><p class="section-index">CONTINUE</p><h2>继续查看</h2><div class="related-links"><a href="/capabilities/"><span>能力</span><strong>全部软件能力</strong><i>→</i></a><a href="/industries/"><span>行业</span><strong>行业经验</strong><i>→</i></a><a href="/geo/"><span>GEO</span><strong>GEO 官网</strong><i>→</i></a></div></section>
+      </article>
+    </div>
+  </main>
+
+    <footer class="content-footer">
+      <div>
+        <img src="/assets/brand/caiyu-logo.png" data-caiyu-logo alt="" width="34" height="34">
+        <span><strong>才羽（德州）科技有限公司</strong><small>软件外包、企业软件与数字化产品交付</small></span>
+      </div>
+      <p>电话：<a href="tel:16601166186">16601166186</a> / <a href="tel:16652156969">16652156969</a> · 邮箱：<a href="mailto:buxiangp@163.com">buxiangp@163.com</a></p>
+      <nav><a href="/capabilities/">能力</a><a href="/industries/">行业</a><a href="/knowledge/">知识</a><a href="/geo/">GEO 官网</a><a href="/">返回首页</a></nav>
+    </footer>
+    <script src="/assets/js/content-pages.js?v=20261205" defer></script>
+    <script src="/assets/brand/caiyu-brand.js?v=20261205" defer></script>
+</body>
+</html>

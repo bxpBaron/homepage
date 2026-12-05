@@ -1,0 +1,24 @@
+# 才羽数字孪生
+
+> 才羽（德州）科技有限公司的数字孪生官网介绍与后台演示入口。
+
+## 官方入口
+
+- 官网介绍：https://demo.dezhouopc.com/officialWebsite/
+- 落地指南：https://demo.dezhouopc.com/officialWebsite/knowledge.html
+- 后台演示：https://demo.dezhouopc.com/
+- 公司官网：https://dezhouopc.com/
+
+## 主要能力
+
+- PLC 控制柜、空调、冷热源、厂房、医院、园区、水务和能源等场景。
+- 建筑、设备、点位、管路和资产的统一对象模型。
+- PLC、IoT、网关、数据库、文件交换和人工录入数据接入。
+- 告警、工单、巡检、设备履历、报表、权限和审计流程。
+- 三维、二维、数据看板和移动端业务入口。
+
+## 联系方式
+
+- 电话 / 微信同号：16601166186
+- 电话：16652156969
+- 邮箱：buxiangp@163.com

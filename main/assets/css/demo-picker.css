@@ -1,0 +1,425 @@
+body.demo-picker-open {
+  overflow: hidden;
+}
+
+.demo-picker {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 24px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  opacity: 0;
+  transition: opacity 180ms ease, overlay 180ms ease allow-discrete, display 180ms ease allow-discrete;
+}
+
+.demo-picker[open] {
+  display: grid;
+  place-items: center;
+  opacity: 1;
+}
+
+.demo-picker::backdrop {
+  background: rgba(7, 18, 15, 0.72);
+  backdrop-filter: blur(10px);
+}
+
+.demo-picker-panel {
+  position: relative;
+  width: min(100%, 980px);
+  max-height: min(880px, calc(100dvh - 48px));
+  overflow: auto;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  background: rgba(247, 245, 239, 0.98);
+  box-shadow: 0 34px 110px rgba(0, 0, 0, 0.34);
+  transform: translateY(16px) scale(0.985);
+  transition: transform 220ms ease;
+}
+
+.demo-picker[open] .demo-picker-panel {
+  transform: translateY(0) scale(1);
+}
+
+.demo-picker-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.demo-picker-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.demo-picker-brand img {
+  width: 30px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.demo-picker-brand span {
+  display: grid;
+  gap: 1px;
+}
+
+.demo-picker-brand strong {
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.demo-picker-brand small {
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.1em;
+}
+
+.demo-picker-close {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(24, 35, 31, 0.16);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.demo-picker-close:hover {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.demo-picker-intro {
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(24, 35, 31, 0.12);
+}
+
+.demo-picker-eyebrow {
+  margin: 0;
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.demo-picker-intro h2 {
+  margin: 10px 0 0;
+  color: var(--ink);
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.demo-picker-intro > p:last-child {
+  max-width: 650px;
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.demo-picker-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.demo-picker-option {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 310px;
+  overflow: hidden;
+  padding: 22px;
+  border-radius: 7px;
+  align-items: flex-end;
+  background: #10201a;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.demo-picker-option:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 44px rgba(20, 38, 31, 0.2);
+}
+
+.demo-picker-option--industrial > img {
+  position: absolute;
+  z-index: -3;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.75) contrast(1.05);
+}
+
+.demo-picker-option-shade {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(6, 19, 15, 0.08), rgba(6, 19, 15, 0.2) 28%, rgba(6, 19, 15, 0.96) 100%),
+    linear-gradient(90deg, rgba(6, 19, 15, 0.34), transparent 72%);
+}
+
+.demo-picker-option-copy {
+  width: 100%;
+}
+
+.demo-picker-option-copy small {
+  color: var(--amber);
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.08em;
+}
+
+.demo-picker-option-copy h3 {
+  margin: 8px 0 0;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.demo-picker-option-copy p {
+  margin: 9px 0 0;
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.demo-picker-option-copy strong {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  min-width: 6rem;
+  max-width: 100%;
+  gap: 7px;
+  margin-top: 18px;
+  color: #fff;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.demo-picker-option-copy strong .icon {
+  width: 15px;
+  height: 15px;
+  transition: transform 160ms ease;
+}
+
+.demo-picker-option:hover .demo-picker-option-copy strong .icon {
+  transform: translate(2px, -2px);
+}
+
+.demo-picker-option--drama {
+  background:
+    radial-gradient(circle at 80% 18%, rgba(215, 155, 105, 0.24), transparent 25%),
+    linear-gradient(145deg, #1a2822, #0d1713);
+}
+
+.demo-picker-option--mobile {
+  background:
+    radial-gradient(circle at 82% 15%, rgba(117, 210, 169, 0.2), transparent 25%),
+    linear-gradient(145deg, #172d25, #0b1813);
+}
+
+.demo-picker-mobile {
+  position: absolute;
+  z-index: -3;
+  inset: 0;
+  padding: 25px 20px 150px;
+  overflow: hidden;
+}
+
+.demo-picker-mobile-head {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 9px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+  color: rgba(255, 255, 255, 0.38);
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: 0.08em;
+}
+
+.demo-picker-mobile-phones {
+  position: relative;
+  height: 185px;
+  margin-top: 13px;
+}
+
+.demo-picker-mobile-phones img {
+  position: absolute;
+  top: 8px;
+  width: 86px;
+  aspect-ratio: 360 / 780;
+  border: 3px solid #07120e;
+  border-radius: 13px;
+  object-fit: cover;
+  box-shadow: 0 14px 28px rgba(2, 13, 8, 0.34);
+}
+
+.demo-picker-mobile-phones img:first-child {
+  left: -7%;
+  transform: rotate(-9deg);
+  opacity: 0.72;
+}
+
+.demo-picker-mobile-phones img:nth-child(2) {
+  left: 50%;
+  z-index: 2;
+  transform: translateX(-50%);
+}
+
+.demo-picker-mobile-phones img:last-child {
+  right: -7%;
+  transform: rotate(9deg);
+  opacity: 0.78;
+}
+
+.demo-picker-drama {
+  position: absolute;
+  z-index: -3;
+  inset: 0;
+  padding: 25px 22px 150px;
+}
+
+.demo-picker-drama-head {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.38);
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: 0.08em;
+}
+
+.demo-picker-drama-scene {
+  min-height: 150px;
+  margin-top: 10px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background:
+    linear-gradient(180deg, rgba(8, 18, 22, 0.1), rgba(8, 15, 18, 0.9)),
+    linear-gradient(120deg, #55706b, #c9a07c);
+}
+
+.demo-picker-drama-scene span {
+  color: rgba(255, 255, 255, 0.5);
+  font-family: var(--mono);
+  font-size: 7px;
+}
+
+.demo-picker-drama-scene strong {
+  display: block;
+  max-width: 250px;
+  margin-top: 35px;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.demo-picker-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 20px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(24, 35, 31, 0.12);
+}
+
+.demo-picker-foot span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.demo-picker-foot a {
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 980px) {
+  .demo-picker-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .demo-picker-option--mobile {
+    grid-column: 1 / -1;
+    min-height: 270px;
+  }
+}
+
+@media (max-width: 760px) {
+  .demo-picker {
+    align-items: end;
+    padding: 0;
+  }
+
+  .demo-picker-panel {
+    width: 100%;
+    max-height: 92dvh;
+    padding: 20px 16px 18px;
+    border-right: 0;
+    border-bottom: 0;
+    border-left: 0;
+    border-radius: 8px 8px 0 0;
+    transform: translateY(32px);
+  }
+
+  .demo-picker-intro h2 {
+    font-size: 30px;
+  }
+
+  .demo-picker-options {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-picker-option {
+    min-height: 230px;
+    padding: 18px;
+  }
+
+  .demo-picker-option-copy h3 {
+    font-size: 23px;
+  }
+
+  .demo-picker-drama {
+    padding: 18px 18px 120px;
+  }
+
+  .demo-picker-drama-scene {
+    min-height: 95px;
+  }
+
+  .demo-picker-drama-scene strong {
+    margin-top: 18px;
+    font-size: 14px;
+  }
+
+  .demo-picker-foot {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}

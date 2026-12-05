@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Apply for Haven & Loom wholesale pricing and request homeware samples." />
+    <title>Trade programme · Haven & Loom</title>
+    <link rel="icon" href="../shared/caiyu-favicon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="/assets/brand/caiyu-brand.css?v=20261205">
+</head>
+  <body data-page="trade">
+    <div id="site-header"></div>
+    <main>
+      <section class="trade-hero">
+        <div>
+          <p class="eyebrow">Trade programme</p>
+          <h1>Buy better.<br /><em>Build slower.</em></h1>
+          <p>Flexible volume pricing, sample credit and production planning for independent retail, hospitality and interiors.</p>
+          <div class="trade-benefits">
+            <span><i data-lucide="package-open"></i>Low MOQ from 30 units</span>
+            <span><i data-lucide="swatch-book"></i>Custom color development</span>
+            <span><i data-lucide="calendar-clock"></i>Seasonal pre-order planning</span>
+            <span><i data-lucide="globe-2"></i>Door-to-door export</span>
+          </div>
+        </div>
+        <img src="assets/images/haven-hero.webp" alt="Haven and Loom trade collection" />
+      </section>
+      <section class="trade-process">
+        <article><span>01</span><h2>Share your range</h2><p>Tell us the pieces, finishes and quantities you have in mind.</p></article>
+        <article><span>02</span><h2>Sample the edit</h2><p>Review materials and finishes in person. Sample fees are credited on qualifying orders.</p></article>
+        <article><span>03</span><h2>Confirm production</h2><p>Approve the final specification, packaging and delivery schedule.</p></article>
+        <article><span>04</span><h2>Track to delivery</h2><p>Follow production and freight updates from your client account.</p></article>
+      </section>
+      <section class="trade-form-section" id="sampling">
+        <div class="trade-form-copy">
+          <p class="eyebrow">Open a trade account</p>
+          <h2>A considered range starts with a clear brief.</h2>
+          <p>This demonstration form saves your brief in the browser and shows the confirmation state without sending data.</p>
+          <div class="contact-card">
+            <span>Trade team</span>
+            <a href="mailto:trade@havenandloom.example">trade@havenandloom.example</a>
+            <a href="tel:+865950000000">+86 595 0000 0000</a>
+            <p>Monday–Friday · 09:00–18:00 China Standard Time</p>
+          </div>
+        </div>
+        <form class="trade-form" data-trade-form id="quote">
+          <div class="form-grid">
+            <label><span>Company name</span><input name="company" autocomplete="organization" required /></label>
+            <label><span>Contact name</span><input name="contact" autocomplete="name" required /></label>
+            <label><span>Business email</span><input type="email" name="email" autocomplete="email" required /></label>
+            <label><span>Country / region</span><input name="country" autocomplete="country-name" required /></label>
+            <label><span>Business type</span><select name="businessType"><option>Independent retailer</option><option>Hospitality</option><option>Interior design</option><option>Distributor</option><option>Other</option></select></label>
+            <label><span>Estimated first order</span><select name="volume"><option>Under $2,500</option><option>$2,500–$10,000</option><option>$10,000–$25,000</option><option>$25,000+</option></select></label>
+          </div>
+          <label><span>What are you looking for?</span><textarea name="brief" rows="5" placeholder="Products, finishes, quantities, target delivery date…" required></textarea></label>
+          <label class="check-field"><input type="checkbox" required /><span>I’d like the trade team to include relevant sample options.</span></label>
+          <button class="button button--dark button--full" type="submit">Send trade enquiry <i data-lucide="arrow-right"></i></button>
+          <small>By submitting, you agree to be contacted about this demonstration enquiry.</small>
+        </form>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <div id="global-dialogs"></div>
+    <script src="../shared/icons/lucide.min.js"></script>
+    <script type="module" src="./app.js"></script>
+    <script src="/assets/brand/caiyu-brand.js?v=20261205" defer></script>
+</body>
+</html>

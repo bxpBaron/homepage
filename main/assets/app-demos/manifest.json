@@ -1,0 +1,106 @@
+{
+  "generatedAt": "2026-12-01",
+  "durationSeconds": 5,
+  "source": "才羽应用实验室微信小程序",
+  "applications": [
+    {
+      "id": "commerce",
+      "name": "羽选商城",
+      "category": "商业零售",
+      "webp": "/assets/app-demos/webp/commerce.webp",
+      "mp4": "/assets/app-demos/mp4/commerce.mp4",
+      "gif": "/assets/app-demos/gif/commerce.gif",
+      "poster": "/assets/app-demos/poster/commerce.webp"
+    },
+    {
+      "id": "map",
+      "name": "城市地图",
+      "category": "位置服务",
+      "webp": "/assets/app-demos/webp/map.webp",
+      "mp4": "/assets/app-demos/mp4/map.mp4",
+      "gif": "/assets/app-demos/gif/map.gif",
+      "poster": "/assets/app-demos/poster/map.webp"
+    },
+    {
+      "id": "management",
+      "name": "企业管理",
+      "category": "企业服务",
+      "webp": "/assets/app-demos/webp/management.webp",
+      "mp4": "/assets/app-demos/mp4/management.mp4",
+      "gif": "/assets/app-demos/gif/management.gif",
+      "poster": "/assets/app-demos/poster/management.webp"
+    },
+    {
+      "id": "assistant",
+      "name": "AI 知识助手",
+      "category": "企业 AI",
+      "webp": "/assets/app-demos/webp/assistant.webp",
+      "mp4": "/assets/app-demos/mp4/assistant.mp4",
+      "gif": "/assets/app-demos/gif/assistant.gif",
+      "poster": "/assets/app-demos/poster/assistant.webp"
+    },
+    {
+      "id": "dashboard",
+      "name": "经营驾驶舱",
+      "category": "数据分析",
+      "webp": "/assets/app-demos/webp/dashboard.webp",
+      "mp4": "/assets/app-demos/mp4/dashboard.mp4",
+      "gif": "/assets/app-demos/gif/dashboard.gif",
+      "poster": "/assets/app-demos/poster/dashboard.webp"
+    },
+    {
+      "id": "booking",
+      "name": "预约服务",
+      "category": "预约到店",
+      "webp": "/assets/app-demos/webp/booking.webp",
+      "mp4": "/assets/app-demos/mp4/booking.mp4",
+      "gif": "/assets/app-demos/gif/booking.gif",
+      "poster": "/assets/app-demos/poster/booking.webp"
+    },
+    {
+      "id": "inspection",
+      "name": "工单巡检",
+      "category": "现场服务",
+      "webp": "/assets/app-demos/webp/inspection.webp",
+      "mp4": "/assets/app-demos/mp4/inspection.mp4",
+      "gif": "/assets/app-demos/gif/inspection.gif",
+      "poster": "/assets/app-demos/poster/inspection.webp"
+    },
+    {
+      "id": "crm",
+      "name": "客户 CRM",
+      "category": "客户管理",
+      "webp": "/assets/app-demos/webp/crm.webp",
+      "mp4": "/assets/app-demos/mp4/crm.mp4",
+      "gif": "/assets/app-demos/gif/crm.gif",
+      "poster": "/assets/app-demos/poster/crm.webp"
+    },
+    {
+      "id": "inventory",
+      "name": "进销存",
+      "category": "库存管理",
+      "webp": "/assets/app-demos/webp/inventory.webp",
+      "mp4": "/assets/app-demos/mp4/inventory.mp4",
+      "gif": "/assets/app-demos/gif/inventory.gif",
+      "poster": "/assets/app-demos/poster/inventory.webp"
+    },
+    {
+      "id": "member",
+      "name": "会员营销",
+      "category": "会员增长",
+      "webp": "/assets/app-demos/webp/member.webp",
+      "mp4": "/assets/app-demos/mp4/member.mp4",
+      "gif": "/assets/app-demos/gif/member.gif",
+      "poster": "/assets/app-demos/poster/member.webp"
+    },
+    {
+      "id": "collection",
+      "name": "移动数据采集",
+      "category": "现场数据",
+      "webp": "/assets/app-demos/webp/collection.webp",
+      "mp4": "/assets/app-demos/mp4/collection.mp4",
+      "gif": "/assets/app-demos/gif/collection.gif",
+      "poster": "/assets/app-demos/poster/collection.webp"
+    }
+  ]
+}

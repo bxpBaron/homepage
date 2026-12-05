@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Forgecraft tool warranty lookup, repair booking and authorized service network." />
+    <title>Service hub · Forgecraft</title>
+    <link rel="icon" href="../shared/caiyu-favicon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="/assets/brand/caiyu-brand.css?v=20261205">
+</head>
+  <body data-page="service">
+    <div id="site-header"></div>
+    <main>
+      <section class="service-hero">
+        <div><p class="eyebrow">Technical service hub</p><h1>KEEP THE<br /><em>JOB MOVING.</em></h1><p>Find warranty coverage, book a repair or locate an authorized service partner.</p><div class="service-hero__links"><a href="#warranty">Check warranty <i data-lucide="shield-check"></i></a><a href="#repair">Book repair <i data-lucide="wrench"></i></a><a href="#documents">Find documents <i data-lucide="file-down"></i></a></div></div>
+        <img src="assets/images/forge-safety.webp" alt="Professional jobsite safety and service equipment" />
+      </section>
+      <section class="service-tools">
+        <article id="warranty"><div class="service-tools__title"><span>01</span><div><p class="eyebrow">Coverage check</p><h2>Warranty lookup</h2></div></div><p>Enter a tool serial number and registered email to view the current coverage record.</p><form data-warranty-form class="compact-form"><label><span>Serial number</span><input name="serial" value="620X-24-88219" required /></label><label><span>Registered email</span><input type="email" name="email" value="jordan@meridiansites.example" required /></label><button class="button button--yellow button--full" type="submit">Check coverage <i data-lucide="search"></i></button></form><div class="warranty-result" data-warranty-result hidden></div></article>
+        <article id="repair"><div class="service-tools__title"><span>02</span><div><p class="eyebrow">Service workflow</p><h2>Book a repair</h2></div></div><p>Describe the equipment issue and preferred service route. A real request would create a ticket and service partner assignment.</p><form data-repair-form class="compact-form"><div class="form-row"><label><span>Model / SKU</span><select name="model"><option>620X Brushless Hammer Drill</option><option>450Q Compact Impact Driver</option><option>720A Angle Grinder</option></select></label><label><span>Serial number</span><input name="serial" placeholder="FC serial" required /></label></div><label><span>Issue description</span><textarea name="issue" rows="4" placeholder="Describe the symptoms, usage and any error indicators." required></textarea></label><button class="button button--dark button--full" type="submit">Create service request <i data-lucide="arrow-up-right"></i></button></form></article>
+      </section>
+      <section class="service-network" id="centers">
+        <div class="section-heading"><div><p class="eyebrow">Authorized network</p><h2>Service where the work is.</h2></div><p>Technical partners are selected for parts access, turnaround and documented repair quality.</p></div>
+        <div class="service-centers" data-service-centers></div>
+      </section>
+      <section class="document-section" id="documents">
+        <div><p class="eyebrow">Technical library</p><h2>Know what is inside the tool.</h2><p>Datasheets, declarations, safety guidance and service diagrams stay online through the product’s working life.</p><a class="button button--outline" href="account.html">Open account library <i data-lucide="arrow-up-right"></i></a></div>
+        <div class="document-categories"><button type="button" data-service-doc="Product datasheets"><i data-lucide="file-text"></i><span><strong>Product datasheets</strong>Power, performance and dimensions</span><i data-lucide="arrow-up-right"></i></button><button type="button" data-service-doc="Declarations and compliance"><i data-lucide="file-check-2"></i><span><strong>Declarations &amp; compliance</strong>CE, UKCA and regional standards</span><i data-lucide="arrow-up-right"></i></button><button type="button" data-service-doc="Service parts diagrams"><i data-lucide="settings-2"></i><span><strong>Service parts diagrams</strong>Exploded views and part numbers</span><i data-lucide="arrow-up-right"></i></button><button type="button" data-service-doc="Application guides"><i data-lucide="book-open-check"></i><span><strong>Application guides</strong>Safe tool and accessory selection</span><i data-lucide="arrow-up-right"></i></button></div>
+      </section>
+      <section class="faq-section"><div><p class="eyebrow">Common questions</p><h2>Before you send it in.</h2></div><div><details open><summary>How long does warranty repair take?<i data-lucide="chevron-down"></i></summary><p>Typical authorized service turnaround is 3–7 business days after the tool arrives and the claim is validated.</p></details><details><summary>Are batteries covered?<i data-lucide="chevron-down"></i></summary><p>FC batteries carry a three-year warranty when registered and used with compatible FC chargers.</p></details><details><summary>Can I book service for multiple assets?<i data-lucide="chevron-down"></i></summary><p>Fleet accounts can open a service ticket per asset and review all activity in the account service panel.</p></details></div></section>
+    </main>
+    <div id="site-footer"></div>
+    <div id="global-dialogs"></div>
+    <script src="../shared/icons/lucide.min.js"></script>
+    <script type="module" src="./app.js"></script>
+    <script src="/assets/brand/caiyu-brand.js?v=20261205" defer></script>
+</body>
+</html>
